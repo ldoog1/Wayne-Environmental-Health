@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wayne Interim Storage | Community Environmental Health Profile</title>
+<style>
+:root{--ink:#172b27;--muted:#5b6d67;--green:#1d5948;--green2:#2f8063;--mint:#e8f2ec;--cream:#f7f7f1;--gold:#d5a84c;--line:#dce5df;--white:#fff}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65}
+header{background:linear-gradient(125deg,#123b32,#24664e);color:white;padding:22px max(6vw,24px) 76px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:1180px;margin:auto}
+.brand{font-weight:800;letter-spacing:.04em}.navlinks{display:flex;gap:18px;flex-wrap:wrap}.navlinks a{color:#e8f3ed;text-decoration:none;font-size:.9rem}.navlinks a:hover{text-decoration:underline}
+.hero{max-width:1180px;margin:68px auto 0}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;color:#b9d9c8;font-weight:700}.hero h1{font-size:clamp(2.5rem,6vw,5rem);line-height:1.02;max-width:850px;margin:14px 0 20px}.hero p{font-size:1.12rem;max-width:690px;color:#e0eee6}.site-tag{display:inline-block;margin-top:16px;border:1px solid #8fb7a0;border-radius:30px;padding:8px 14px;font-size:.9rem}
+main{max-width:1180px;margin:-34px auto 0;padding:0 22px 70px}
+.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.quick article{background:white;border:1px solid var(--line);border-radius:15px;padding:20px;box-shadow:0 10px 28px #153c2c0b}.quick strong{display:block;font-size:1.5rem;color:var(--green)}.quick span{color:var(--muted);font-size:.88rem}
+section{scroll-margin-top:24px;background:white;border:1px solid var(--line);border-radius:18px;padding:clamp(22px,4vw,42px);margin-top:22px;box-shadow:0 8px 24px #153c2c08}
+.kicker{color:var(--green2);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.72rem}h2{font-size:clamp(1.65rem,3vw,2.4rem);line-height:1.15;margin:7px 0 14px}h3{margin:24px 0 8px;color:var(--green)}p{margin:10px 0}.muted{color:var(--muted)}.toc{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}.toc a{padding:13px 15px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--green);font-weight:700;background:#fbfdfb}.toc a:hover{background:var(--mint)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}.statrow{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:18px 0}.stat{background:var(--mint);padding:17px;border-radius:12px}.stat b{display:block;font-size:1.55rem;color:var(--green)}.stat small{color:var(--muted)}
+.chart{padding:18px;background:#fbfcfa;border:1px solid var(--line);border-radius:13px;margin:18px 0}.chart h3{margin:0 0 14px}.barline{display:grid;grid-template-columns:125px 1fr 65px;align-items:center;gap:10px;margin:12px 0;font-size:.9rem}.track{height:14px;background:#e5ece7;border-radius:20px;overflow:hidden}.fill{height:100%;background:var(--green2);border-radius:20px}.fill.gold{background:var(--gold)}.chartnote{font-size:.8rem;color:var(--muted);margin-top:12px}
+.callout{border-left:4px solid var(--gold);background:#fbf6e9;padding:15px 18px;border-radius:0 10px 10px 0;margin:18px 0}.source{font-size:.88rem;color:var(--muted)}a{color:#236b56}table{width:100%;border-collapse:collapse;margin:15px 0;font-size:.92rem}th,td{text-align:left;padding:11px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--green);background:#f1f6f2}
+.timeline{border-left:2px solid #b6d0c0;margin:20px 0 0 8px;padding-left:22px}.event{position:relative;margin:0 0 22px}.event:before{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--green2);left:-28px;top:8px}.year{font-weight:800;color:var(--green)}
+.mapbox{min-height:180px;border:1px dashed #9db9a8;border-radius:12px;background:linear-gradient(135deg,#edf4ee,#f8faf7);display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;color:var(--muted)}.mapbox b{color:var(--green)}
+footer{background:#123b32;color:#dcebe2;padding:34px max(6vw,24px);text-align:center}footer a{color:#dcebe2}
+.refs li{margin:0 0 14px;overflow-wrap:anywhere}.pill{display:inline-block;border-radius:20px;padding:3px 9px;background:#edf4ef;color:var(--green);font-size:.76rem;font-weight:700}
+@media(max-width:760px){.quick,.grid2,.toc{grid-template-columns:1fr}.navlinks{display:none}.hero{margin-top:48px}.barline{grid-template-columns:95px 1fr 55px;font-size:.8rem}}
+</style>
+</head>
+<body>
+<header>
+<nav><div class="brand">WAYNE · ENVIRONMENTAL PROFILE</div><div class="navlinks"><a href="#overview">Overview</a><a href="#air">Air</a><a href="#water">Water</a><a href="#hazardous">Hazardous Waste</a><a href="#health">Health</a><a href="#history">History</a><a href="#action">Action Plan</a><a href="#references">References</a></div></nav>
+<div class="hero">
+<div class="eyebrow">Community Environmental Health Profile</div>
+<h1>Wayne Interim Storage Superfund Site</h1>
+<p>An overview of environmental conditions, community health indicators, and the industrial history connected to the Interim Storage site in Wayne Township, New Jersey.</p>
+<div class="site-tag">868 Black Oak Ridge Road · Wayne Township, NJ 07470</div>
+</div>
+</header>
+<main>
+<section id="overview">
+<div class="kicker">Start here</div><h2>Table of Contents</h2>
+<p class="muted">Explore the five research categories, the proposed community action, and the source list.</p>
+<div class="toc">
+<a href="#air">01 · Air Quality</a><a href="#water">02 · Water Quality</a><a href="#hazardous">03 · Hazardous Waste</a><a href="#health">04 · Health Status</a><a href="#history">05 · Industry History</a><a href="#action">06 · Action Plan</a><a href="#maps">07 · Maps & Visuals</a><a href="#references">08 · References</a>
+</div>
+<div class="quick">
+<article><strong>26.6 ppb</strong><span>Ozone level reported for Wayne</span></article>
+<article><strong>0 / 720</strong><span>Coliform bacteria detected in reported samples</span></article>
+<article><strong>2003</strong><span>Year the main site remediation was completed</span></article>
+</div>
+<div class="callout"><b>Research scope:</b> This profile brings together the group’s community research and supporting public records about the Wayne Interim Storage site.</div>
+</section>
+
+<section id="air">
+<div class="kicker">Category 01</div><h2>Air Quality</h2>
+<p>The reported air pollution measurements for Wayne Township were below the comparison averages. Ozone was reported at 26.6 ppb, compared with an average of 28.7 ppb. Particle matter was reported at 8.7 μg/m³, compared with an average of 10.2 μg/m³.</p>
+<div class="statrow"><div class="stat"><b>26.6 ppb</b><small>Ozone · compared with 28.7 ppb average</small></div><div class="stat"><b>8.7 μg/m³</b><small>Particle matter · compared with 10.2 μg/m³ average</small></div></div>
+<div class="chart"><h3>Reported pollutant measurements vs. averages</h3>
+<div class="barline"><span>Ozone: Wayne</span><div class="track"><div class="fill" style="width:92.7%"></div></div><b>26.6</b></div>
+<div class="barline"><span>Ozone: average</span><div class="track"><div class="fill gold" style="width:100%"></div></div><b>28.7</b></div>
+<div class="barline"><span>Particle: Wayne</span><div class="track"><div class="fill" style="width:85.3%"></div></div><b>8.7</b></div>
+<div class="barline"><span>Particle: average</span><div class="track"><div class="fill gold" style="width:100%"></div></div><b>10.2</b></div>
+<div class="chartnote">Bar lengths are scaled within each pollutant comparison. Values and units are reported in the community environmental profile.</div></div>
+<h3>December air quality</h3>
+<p>The assessment reports that average December air quality in 2023 was 54.8% Good and 45.2% Moderate.</p>
+<div class="chart"><h3>December 2023 air quality</h3><div class="barline"><span>Good</span><div class="track"><div class="fill" style="width:54.8%"></div></div><b>54.8%</b></div><div class="barline"><span>Moderate</span><div class="track"><div class="fill gold" style="width:45.2%"></div></div><b>45.2%</b></div></div>
+<h3>Summary</h3>
+<p>While Wayne Township has a historical and present record of being a clean, mainly air-pollutant-free town, there have been historical instances of industrial and episodic smoke events. In June 2023, smoke from a wildfire in Canada moved into the northeastern United States and northern New Jersey. The reported Air Quality Index (AQI) reached 332, categorized as “hazardous,” and schools across Wayne dismissed students early because of the air conditions (U.S. Environmental Protection Agency, n.d.).</p>
+
+</section>
+
+<section id="water">
+<div class="kicker">Category 02</div><h2>Water Quality</h2>
+<p>Wayne Township's 2025 Consumer Confidence Report indicates that no reported water-quality risks were above the applicable standards (Wayne Township, 2025). The township continues monitoring and testing. The assessment reports zero coliform bacteria detected in more than 720 samples, and that contaminants were at or below New Jersey guideline standards.</p>
+<div class="statrow"><div class="stat"><b>0 / 720</b><small>Coliform bacteria detected in samples</small></div><div class="stat"><b>5.1 gpg</b><small>Water hardness · described as moderately hard</small></div></div>
+<h3>Selected water-testing results</h3>
+<table><thead><tr><th>Measure</th><th>Reported result</th><th>What the research says</th></tr></thead><tbody>
+<tr><td>Total coliform bacteria</td><td>0.00%</td><td>0 detected in over 720 samples</td></tr>
+<tr><td>Lead</td><td>0 mg/L</td><td>Below the listed 0.177 mg/L result range value</td></tr>
+<tr><td>Copper</td><td>0.0922 mg/L</td><td>Below the 1.3 mg/L comparison value</td></tr>
+<tr><td>Water hardness</td><td>5.1 gpg (87 mg/L)</td><td>Considered moderately hard</td></tr>
+</tbody></table>
+<h3>Summary</h3>
+<p>Wayne's water quality remains above the standards provided by state regulatory agencies. Flooding is another environmental concern for the township. The area's relatively flat landscape can make it difficult for precipitation to drain efficiently, contributing to flooding in Wayne communities and along roadways such as Route 23 and I-287. Floodwater can potentially contaminate surrounding bodies of water, which makes continued monitoring important.</p>
+<p>The 2025 report states that all listed secondary compounds were under the provided amounts, and that lead and copper were below the comparison values shown in the report.</p>
+
+</section>
+
+<section id="hazardous">
+<div class="kicker">Category 03</div><h2>Hazardous Waste</h2>
+<p>Approximately 40,000 cubic yards of contaminated soil were removed from 868 Black Oak Ridge Road because of thorium contamination. The assessment also notes that thorium contamination increased radiation levels in the area and identifies inhalation as a major route of exposure.</p>
+<h3>Historical contamination</h3>
+<p>From 1948 to 2003, contaminated soil and materials were associated with the site. The site history describes thorium contamination connected to the site's former industrial operations and notes that some contamination spread to other properties through erosion and sewers.</p>
+<h3>Modern household hazardous-waste collection</h3>
+<p>Wayne Township's household hazardous-waste collection events are listed as operating from 7:30 AM to 2:00 PM, rain or shine.</p>
+<table><thead><tr><th>Date</th><th>Collection location</th></tr></thead><tbody>
+<tr><td>Saturday, March 28</td><td>Montclair State University</td></tr>
+<tr><td>Saturday, May 30</td><td>West Milford Recycling Center</td></tr>
+<tr><td>Sunday, September 20</td><td>PCCC Wanaque Campus</td></tr>
+<tr><td>Sunday, November 1</td><td>City of Passaic Lot</td></tr>
+</tbody></table>
+<p class="source">Source: Wayne Township (2025).</p>
+<h3>Summary</h3>
+<p>The amount of hazardous material associated with the site was reduced through cleanup and remediation (U.S. Department of Energy, n.d.; U.S. Environmental Protection Agency, 2012). Wayne's history includes earlier industrial activity involving Rare Earth Inc. and W.R. Grace and Company, while current household hazardous-waste collection programs provide residents with a way to dispose of certain materials safely.</p>
+</section>
+
+<section id="health">
+<div class="kicker">Category 04</div><h2>Health Status</h2>
+<p>The New Jersey Department of Health community data summary for Wayne Township includes indicators covering demographics, environmental conditions, sites, the built environment, and public health (New Jersey Department of Health, n.d.).</p>
+<h3>Selected community indicators shown in the source table</h3>
+<table><thead><tr><th>Indicator</th><th>Reported value</th><th>Time period in source</th></tr></thead><tbody>
+<tr><td>Population</td><td>53,665</td><td>2016–2020</td></tr>
+<tr><td>Air cancer risk</td><td>165 per million</td><td>2017</td></tr>
+<tr><td>Combined hazard index</td><td>2.7</td><td>2017</td></tr>
+<tr><td>Urban land area flooded</td><td>14.8%</td><td>2021</td></tr>
+<tr><td>Contaminated sites</td><td>2.10 sites per square mile</td><td>2022</td></tr>
+<tr><td>Asthma (ED)</td><td>19.0 age-adjusted rate per 10,000</td><td>2016–2019</td></tr>
+<tr><td>Heart attack (AMI) (IP)</td><td>13.1 age-adjusted rate per 10,000</td><td>2016–2019</td></tr>
+<tr><td>All cancer deaths</td><td>131.7 age-adjusted rate per 100,000</td><td>2015–2019</td></tr>
+</tbody></table>
+<h3>Summary</h3>
+<p>The table includes measures related to cancer, heart disease, asthma, lead, stroke, and other health indicators. The community data summary provides indicators that can be considered alongside local environmental conditions when evaluating public health. These are community-level indicators and do not, by themselves, establish that the former Interim Storage site caused any particular health outcome.</p>
+
+</section>
+
+<section id="history">
+<div class="kicker">Category 05</div><h2>Industry History</h2>
+<p>The Interim Storage site has a history connected to rare-earth and thorium processing. Federal records confirm that Rare Earths, Inc. and W.R. Grace operated the approximately 6.5-acre facility from 1948 to 1971 (DOE, n.d.; EPA, 2012). Historical site records state that Rare Earth Inc. and W.R. Grace and Company operated at the site and that contaminated waste was buried there.</p>
+<div class="timeline">
+<div class="event"><div class="year">1948–1971</div><p>Rare Earth Inc. and W.R. Grace and Company extracted thorium and rare-earth elements. Contaminated waste was buried at the site.</p></div>
+<div class="event"><div class="year">1984</div><p>The site was identified as radioactively contaminated and included in the federal cleanup program. The U.S. Environmental Protection Agency placed the site on the National Priorities List in 1984 (U.S. Environmental Protection Agency, 2012).</p></div>
+<div class="event"><div class="year">2003</div><p>The U.S. Army Corps of Engineers completed the main site remediation. Federal site records identify September 2003 as the construction-completion milestone (DOE, n.d.; EPA, n.d.).</p></div>
+<div class="event"><div class="year">2006</div><p>The property was transferred to Wayne Township for recreational use (DOE, n.d.).</p></div>
+<div class="event"><div class="year">2010</div><p>Additional residual radioactive contamination was addressed in rights-of-way. This was follow-up work, not a replacement for the 2003 main-site completion date (DOE, 2025).</p></div>
+<div class="event"><div class="year">2012</div><p>The EPA removed the site from the Superfund National Priorities List after reviewing the completed cleanup (EPA, 2012).</p></div>
+</div>
+<h3>Summary</h3>
+<p>From the early 1950s to the early 1970s, Rare Earth Inc. and W.R. Grace and Company used the 6.5-acre site as a rare-earth and thorium processing facility. Over time, contaminated waste material was buried there. Some thorium contamination spread to other properties through erosion and sewers, according to the historical site material. Cleanup work followed, with the Department of Energy and the U.S. Army Corps of Engineers involved in the remediation process (U.S. Department of Energy, n.d.; U.S. Environmental Protection Agency, 2012).</p>
+
+</section>
+
+<section id="action">
+<div class="kicker">Community response</div><h2>Action Plan</h2>
+<p class="muted">A community-focused proposal to support safe disposal practices and protect local water resources.</p>
+<h3>Proposed action: Improve community awareness of household hazardous-waste disposal and water-quality protection</h3>
+<p><b>Rationale:</b> The assessment describes a history of thorium-related contamination at the Interim Storage site and identifies household hazardous-waste collection events as a current community resource. It also notes that flooding can create a potential pathway for contamination to reach nearby bodies of water. Improving awareness of safe disposal and water-quality protection addresses both concerns without assuming that current drinking water is unsafe.</p>
+<h3>Basic implementation process</h3>
+<ol>
+<li>Prepare a short community information page explaining which household hazardous materials are accepted and not accepted at the collection events listed in the assessment.</li>
+<li>Share the information through school and community communication channels before the listed collection dates.</li>
+<li>Include the township's water-quality report and explain the reported findings about coliform, lead, and copper testing.</li>
+<li>Encourage residents to use the official collection information and follow the township's current instructions for disposal.</li>
+</ol>
+<h3>Desired outcomes and monitoring</h3>
+<ul>
+<li><b>Desired outcome:</b> Greater awareness of proper household hazardous-waste disposal and available collection events.</li>
+<li><b>Desired outcome:</b> Better community understanding of the difference between historical site contamination and the current water-testing results reported by the township.</li>
+<li><b>Monitoring:</b> Record when and where the information page is distributed, count page views if it is shared online, and gather basic feedback from participants or community members.</li>
+<li><b>Monitoring:</b> Review each new township water-quality report for the testing categories discussed in the community environmental assessment, including coliform bacteria, lead, and copper.</li>
+</ul>
+<h3>People and resources involved</h3>
+<p>The project can be coordinated by a student/community outreach team working with Wayne Township's environmental or public works representatives and the county household hazardous-waste collection program. Materials can include a digital information page, the township's water-quality report, and the official household hazardous-waste collection guide.</p>
+<h3>Suggested schedule</h3>
+<table><thead><tr><th>Stage</th><th>Activity</th><th>Measure of progress</th></tr></thead><tbody>
+<tr><td>Planning</td><td>Prepare a clear disposal guide and water-quality information page.</td><td>Information page completed and reviewed.</td></tr>
+<tr><td>Outreach</td><td>Share the information through school and community communication channels before collection events.</td><td>Number of outreach channels used and page views, where available.</td></tr>
+<tr><td>Follow-up</td><td>Collect community feedback and review the next available township water-quality report.</td><td>Feedback themes recorded and testing results compared over time.</td></tr>
+</tbody></table>
+</section>
+
+<section id="maps">
+<div class="kicker">Visual evidence</div><h2>Maps & Data Visuals</h2>
+<h3>Map 1 · Wayne Township regional location</h3>
+<p>The EPA MyEnvironment map shows the Wayne Township area used in the air-quality assessment.</p>
+<p><a href="https://geopub.epa.gov/myem/envmap/myenv.html?minx=-74.28785&amp;miny=40.87174&amp;maxx=-74.17585&amp;maxy=40.98374&amp;ve=13,40.92774,-74.23185&amp;pText=Wayne%2C%20New%20Jersey&amp;pTheme=home" target="_blank" rel="noopener">View the EPA MyEnvironment map for Wayne Township ↗</a></p>
+<h3>Map 2 · Wayne Interim Storage site location</h3>
+<p>The U.S. Department of Energy identifies the Wayne site at 868 Black Oak Ridge Road in Wayne Township, near Paterson and approximately 20 miles northeast of Newark. The locator below is a simplified illustration of the site's regional position and nearby roads.</p>
+<div class="chart" style="padding:14px;overflow:hidden">
+<svg viewBox="0 0 900 520" role="img" aria-labelledby="wayneMapTitle wayneMapDesc" style="display:block;width:100%;height:auto;background:#f3f7f3;border-radius:10px">
+<title id="wayneMapTitle">Wayne Interim Storage site regional locator map</title>
+<desc id="wayneMapDesc">A schematic map of northern New Jersey showing the Wayne site near Paterson, north of Newark, with Interstate 287 and Route 202 nearby. Not to scale.</desc>
+<defs>
+ <pattern id="mapGrid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#dce8df" stroke-width="1"/></pattern>
+ <filter id="pinShadow" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-opacity=".22"/></filter>
+</defs>
+<rect width="900" height="520" fill="#edf4ef"/><rect width="900" height="520" fill="url(#mapGrid)"/>
+<!-- regional water and green areas -->
+<path d="M40 75 C145 38 210 88 260 145 S345 225 300 280 S205 355 170 450 L55 465Z" fill="#d8e9e9"/>
+<path d="M620 40 C690 90 720 150 690 220 S740 330 820 370 L900 390 L900 0Z" fill="#dcebea"/>
+<path d="M355 45 C430 85 470 120 500 175 S555 270 525 330 S465 415 500 500" fill="none" stroke="#b7d5c1" stroke-width="32" opacity=".55"/>
+<!-- regional highways -->
+<path d="M115 390 C245 335 340 280 460 255 S680 190 820 120" fill="none" stroke="#fff" stroke-width="19"/>
+<path d="M115 390 C245 335 340 280 460 255 S680 190 820 120" fill="none" stroke="#477d9a" stroke-width="7"/>
+<path d="M220 65 C280 145 350 205 440 255 S590 340 760 450" fill="none" stroke="#fff" stroke-width="17"/>
+<path d="M220 65 C280 145 350 205 440 255 S590 340 760 450" fill="none" stroke="#d2a34a" stroke-width="6"/>
+<path d="M75 250 C210 245 310 250 440 255 S690 260 845 280" fill="none" stroke="#fff" stroke-width="14"/>
+<path d="M75 250 C210 245 310 250 440 255 S690 260 845 280" fill="none" stroke="#d2a34a" stroke-width="5"/>
+<!-- roads and labels -->
+<g font-family="Arial,sans-serif" fill="#29453a">
+ <text x="54" y="35" font-size="17" font-weight="700" letter-spacing="2">NORTHERN NEW JERSEY</text>
+ <text x="610" y="72" font-size="17" fill="#6b8d91">NEW YORK STATE</text>
+ <text x="470" y="225" font-size="14" font-weight="700" fill="#315d75">I-287</text>
+ <text x="320" y="125" font-size="14" font-weight="700" fill="#8a6422">US 202</text>
+ <text x="730" y="300" font-size="14" font-weight="700" fill="#8a6422">Route 23</text>
+ <text x="505" y="340" font-size="19" font-weight="700">Paterson</text>
+ <text x="390" y="470" font-size="19" font-weight="700">Newark</text>
+ <text x="690" y="445" font-size="15">Jersey City</text>
+ <text x="150" y="470" font-size="14" fill="#60786c">Wayne Township area</text>
+</g>
+<!-- site marker -->
+<g filter="url(#pinShadow)"><path d="M500 154 C500 129 520 111 544 111 C568 111 588 129 588 154 C588 188 544 224 544 224 S500 188 500 154Z" fill="#b83a32"/><circle cx="544" cy="153" r="13" fill="#fff"/><circle cx="544" cy="153" r="7" fill="#b83a32"/></g>
+<path d="M590 150 L650 125" stroke="#b83a32" stroke-width="2.5"/><rect x="645" y="91" width="220" height="76" rx="10" fill="#fff" stroke="#c9d9ce" stroke-width="2"/>
+<text x="660" y="119" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#96342d">WAYNE SITE</text>
+<text x="660" y="143" font-family="Arial,sans-serif" font-size="13" fill="#40564b">868 Black Oak Ridge Road</text>
+<g transform="translate(825 420)"><path d="M0 45V0 M-10 14L0 0L10 14" fill="none" stroke="#365c49" stroke-width="3"/><text x="-5" y="66" font-family="Arial,sans-serif" font-size="14" fill="#365c49">N</text></g>
+<text x="26" y="500" font-family="Arial,sans-serif" font-size="12" fill="#62786c">Schematic regional locator · Not to scale · Based on U.S. DOE site-location information</text>
+</svg>
+<p class="source" style="padding:8px 4px 0">Source: U.S. Department of Energy, <i>Long-Term Stewardship Plan for Completed FUSRAP Sites</i> (2025), Figure 32-1.</p>
+<p><a href="https://www.energy.gov/sites/default/files/2025-08/S14490-8.0_LTSP.pdf#page=189" target="_blank" rel="noopener">View the original U.S. Department of Energy map (PDF) ↗</a></p>
+</div>
+<h3>Chart 1 · Air quality measurements</h3>
+<p>The chart in the Air Quality section compares Wayne's reported ozone and particle-matter measurements with the averages included in the assessment.</p>
+<h3>Chart 2 · December 2023 air quality</h3>
+<p>The chart in the Air Quality section displays the reported 54.8% Good and 45.2% Moderate breakdown.</p>
+<h3>16S rRNA and soil microbial communities</h3>
+<p>16S rRNA gene sequencing is a laboratory method used to identify and compare bacteria in environmental samples such as soil. Scientists examine differences in the gene sequence to estimate which bacterial groups are present and compare the relative composition of microbial communities between samples (Smets et al., 2016).</p>
+<p>Soil microbial communities are one part of a larger soil ecosystem. Comparing bacterial community composition across sampling locations can help researchers investigate biological differences in soil. Results are interpreted alongside soil chemistry, site conditions, and sampling methods rather than being treated as a stand-alone measure of soil health.</p>
+<div class="chart"><h3>How 16S rRNA analysis is used</h3>
+<div class="barline"><span>Soil sampling</span><div class="track"><div class="fill" style="width:100%"></div></div><b>Step 1</b></div>
+<div class="barline"><span>DNA analysis</span><div class="track"><div class="fill" style="width:100%"></div></div><b>Step 2</b></div>
+<div class="barline"><span>Identify bacteria</span><div class="track"><div class="fill" style="width:100%"></div></div><b>Step 3</b></div>
+<div class="barline"><span>Compare samples</span><div class="track"><div class="fill" style="width:100%"></div></div><b>Step 4</b></div>
+<div class="chartnote">16S rRNA analysis follows a sequence of sampling, laboratory analysis, bacterial identification, and comparison.</div>
+</div>
+<p class="source">Scientific background: Smets et al. (2016), who describe methods for measuring soil bacterial abundance and community composition through 16S rRNA gene sequencing.</p>
+</section>
+
+<section id="references">
+<div class="kicker">Sources</div><h2>References</h2>
+<ol class="refs">
+<li>New Jersey Department of Health. (n.d.). <i>Community data summary: Passaic County, Wayne Township</i>. https://www.nj.gov/health/hcpnj/documents/county-reports/Summaryreportonly/PASSAIC_WAYNE%20TWP_Summaryreport.pdf</li>
+<li>Smets, W., Leff, J. W., Bradford, M. A., McCulley, R. L., Lebeer, S., &amp; Fierer, N. (2016). A method for simultaneous measurement of soil bacterial abundances and community composition via 16S rRNA gene sequencing. <i>Soil Biology and Biochemistry, 96</i>, 145–151. https://doi.org/10.1016/j.soilbio.2016.02.003</li>
+<li>U.S. Department of Energy. (n.d.). <i>Wayne, New Jersey, site</i>. https://www.energy.gov/lm/wayne-new-jersey-site</li>
+<li>U.S. Department of Energy. (1996). <i>Management action process document for the Wayne, New Jersey, FUSRAP site</i>. https://lmpublicsearch.lm.doe.gov/lmsites/wayne_01.06_0563_a.pdf</li>
+<li>U.S. Department of Energy. (2025). <i>2025 FUSRAP stakeholder report</i>. https://www.energy.gov/sites/default/files/2025-08/2025_FUSRAP_Stakeholder_Report_FINAL.pdf</li>
+<li>U.S. Environmental Protection Agency. (n.d.). <i>W.R. Grace &amp; Co., Inc./Wayne Interim Storage Site (USDOE): Superfund site profile</i>. https://cumulis.epa.gov/supercpad/cursites/csitinfo.cfm?id=0202931</li>
+<li>U.S. Environmental Protection Agency. (2012, September 25). <i>W.R. Grace and Co./Wayne Interim Storage Site removed from Superfund list after cleanup</i>. https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/f2ddcaa5ae8bbe8585257a84005a01c4.html</li>
+<li>U.S. Environmental Protection Agency. (n.d.). <i>MyEnvironment: Wayne, New Jersey</i>. https://geopub.epa.gov/myem/envmap/myenv.html?minx=-74.28785&amp;miny=40.87174&amp;maxx=-74.17585&amp;maxy=40.98374&amp;ve=13,40.92774,-74.23185&amp;pText=Wayne%2C%20New%20Jersey&amp;pTheme=home</li>
+<li>Wayne Township. (2025). <i>2025 Consumer Confidence Report</i>. https://waynetownship.com/wp-content/uploads/2025/04/2025-CCR-FINAL.pdf</li>
+<li>Wayne Township. (2025). <i>Household hazardous waste collections</i>. https://waynetownship.com/2025-household-hazardous-waste-collections/</li>
+<li>National Cancer Institute. (n.d.). <i>Thorium</i>. https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/thorium</li>
+<li>U.S. Department of Justice. (1998). <i>Wayne Interim Storage Site</i>. https://www.justice.gov/archive/opa/pr/1998/April/204.htm.html</li>
+</ol>
+
+</section>
+</main>
+<footer><b>Wayne Interim Storage · Community Environmental Health Profile</b><p>Community Environmental Health Profile · Wayne Township, New Jersey</p><a href="#overview">Back to top ↑</a></footer>
+</body>
+</html>
